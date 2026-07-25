@@ -1,0 +1,23 @@
+CARTA MUSICAL PARA ALI — LISTA PARA GITHUB PAGES
+
+1. Abre el repositorio "alii-eternal-sunshine" en GitHub Desktop.
+2. En el Explorador de archivos, abre la carpeta local del repositorio.
+3. Borra solamente los archivos viejos de la página y copia dentro de esa
+   carpeta TODO el contenido de este ZIP.
+4. Regresa a GitHub Desktop.
+5. Escribe un resumen, por ejemplo: "nuevo tocadiscos para Ali".
+6. Pulsa "Commit to main" y después "Push origin".
+7. En GitHub abre Settings > Pages.
+8. En "Build and deployment" elige:
+   Source: Deploy from a branch
+   Branch: main
+   Folder: / (root)
+9. Pulsa Save.
+
+La página quedará en:
+https://TU-USUARIO.github.io/alii-eternal-sunshine/
+
+Nota sobre la música:
+El primer toque en "toca para comenzar" es necesario porque los navegadores
+bloquean el sonido automático antes de que la persona interactúe con la página.
+Después de ese toque, la canción cambia automáticamente al cambiar de álbum.
